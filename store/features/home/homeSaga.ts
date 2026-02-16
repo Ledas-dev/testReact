@@ -1,4 +1,5 @@
 import { call, put, takeLatest } from 'redux-saga/effects'
+
 import { setGits, fetchGitsRequest, searchGits } from './homeSlice'
 import { gitsApi } from '../../../axios/axios'
 import type { Git } from '../../../axios/types'

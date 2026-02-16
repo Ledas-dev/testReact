@@ -1,6 +1,8 @@
 import { useEffect } from 'react'
-import { Input } from '../../components/Input/Input'
 import { Link } from 'react-router-dom'
+
+import { Input } from '../../components/Input/Input'
+
 import { useAppSelector, useAppDispatch } from '../../store/hook'
 import { fetchGitsRequest, searchGits } from '../../store/features/home/homeSlice'
 import { searchScheme } from './scheme/scheme'

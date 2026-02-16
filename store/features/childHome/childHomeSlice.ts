@@ -1,6 +1,7 @@
 import { createSlice } from '@reduxjs/toolkit'
+import type { PayloadAction } from '@reduxjs/toolkit'
+
 import type { Git } from '../../../axios/types'
-import { PayloadAction } from '@reduxjs/toolkit'
 
 export interface childHome {
   git: Git | null

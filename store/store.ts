@@ -1,10 +1,11 @@
 import { configureStore } from '@reduxjs/toolkit'
+import createSagaMiddleware from 'redux-saga'
+
 import countNDS from "../pages/NDS/store/NdsSlice"
 import homeSlice from "./features/home/homeSlice"
 import { homeSaga } from "./features/home/homeSaga"
 import { childHomeSaga } from './features/childHome/childHomeSaga'
 import childHomeStore from "./features/childHome/childHomeSlice"
-import createSagaMiddleware from 'redux-saga'
 
 
 const sagaMiddleware = createSagaMiddleware()

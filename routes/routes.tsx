@@ -3,6 +3,10 @@ import { lazy } from "react"
 import Layouts from "../layouts/layouts.tsx"
 import { Route } from 'react-router-dom'
 
+const Home = lazy(() => import('../pages/Home/Home.tsx'))
+const NDS = lazy(() => import('../pages/NDS/NDS.tsx'))
+const ChildHome = lazy(() => import('../pages/Home/ChildHome/ChildHome.tsx'))
+
 export interface AppRoute {
   path?: string,
   index?: boolean,
@@ -11,10 +15,6 @@ export interface AppRoute {
   children?: AppRoute[],
   inMenu?: boolean
 }
-
-const Home = lazy(() => import('../pages/Home/Home.tsx'))
-const NDS = lazy(() => import('../pages/NDS/NDS.tsx'))
-const ChildHome = lazy(() => import('../pages/Home/ChildHome/ChildHome.tsx'))
 
 export const routes: AppRoute[] = [{
   path: '/',
